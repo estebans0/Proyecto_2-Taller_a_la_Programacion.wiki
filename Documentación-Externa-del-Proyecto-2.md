@@ -64,47 +64,57 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
 
  ## Resultados
  
- | __Nombre de la función__ |
+ | __Pantalla inicial__ |
  | -------------------------- |
- | Esta es la primera pantalla del juego en la cual se puede elegir ya se continuar o salir. |
+ | Esta pantalla inicial funciona como introducción y ofrece las opciones de continuar con el juego o salir del mismo. |
  | ![](https://i.imgur.com/bA0z84R.png) |
 
  | __Pantalla de selección inicial__ |
  | -------------------------- |
+ | Desde esta pantalla el jugador puede acceder a las opciones de "about" para ver la información del juego, ver puntajes o seleccionar el nivel. |
  | ![](https://i.imgur.com/Ac19Jzl.png) |
 
  | __Pantalla About__ |
  | -------------------------- |
+ | Desde esta pantalla el jugador puede informarse sobre la información del juego. |
  | ![](https://i.imgur.com/Aukx1E6.png) |
 
  | __Pantalla de ayuda__ |
  | -------------------------- |
+ | Desde esta pantalla el jugador puede leer las instrucciones del juego. |
  | ![](https://i.imgur.com/0M82QeB.png) |
 
  | __Pantalla de selección de niveles__ |
  | -------------------------- |
+ | Desde esta pantalla el jugador puede ingresar su nombre de jugador al igual que seleccionar un nivel específico o comenzar desde el nivel 1. |
  | ![](https://i.imgur.com/pjofTVh.png) |
 
  | __Nivel 1__ |
  | -------------------------- |
+ | Se muestra la pantalla del nivel 1 en la cual aparece la nave del jugador, 3 asteroides, al igual que los indicadores de información pertinentes. |
  | ![](https://i.imgur.com/Mj7bEep.png) |
 
  | __Nivel 2__ |
  | -------------------------- |
+ | Se muestra la pantalla del nivel 2 en la cual aparece la nave del jugador, 4 asteroides, al igual que los indicadores de información pertinentes. |
  | ![](https://i.imgur.com/efCaG2m.png) |
 
  | __Nivel 3__ |
  | -------------------------- |
+ | Se muestra la pantalla del nivel 3 en la cual aparece la nave del jugador, 5 asteroides, al igual que los indicadores de información pertinentes. |
  | ![](https://i.imgur.com/7eh0Kuq.png) |
 
  | __¡Has perdido!__ |
  | -------------------------- |
+ | Esta pantalla aparece cuando el jugador pierde todas sus vidas. Se ofrece la opción de intentar de nuevo o devolverse al menú de selección de niveles |
  | ![](https://i.imgur.com/EoK9WpG.png) |
 
  | __¡Victoria!__ |
  | -------------------------- |
+ | Esta pantalla aparece cuando el jugador supera el nivel. Se ofrece la opción de avanzar al siguiente nivel o devolverse al menú de selección de niveles |
  | ![](https://i.imgur.com/OF3LmHM.png) |
 
  | __¡Victoria final!__ |
  | -------------------------- |
+ | Esta pantalla aparece cuando el jugador supera el útimo nivel. Dado que el jugador ha superado todos los niveles sólo se ofrece la opción de devolverse al menú de selección de niveles |
  | ![](https://i.imgur.com/7elEDDp.png) |
