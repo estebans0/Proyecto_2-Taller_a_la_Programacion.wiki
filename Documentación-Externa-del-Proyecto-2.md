@@ -64,6 +64,10 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
 
  ## Resultados
  
- | __Pantalla Inicial__ |
+ | __Pantalla inicial__ |
  | -------------------------- |
  | ![](https://i.imgur.com/bA0z84R.png) |
+
+ | __Pantalla de selección inicial__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/Ac19Jzl.png) |
