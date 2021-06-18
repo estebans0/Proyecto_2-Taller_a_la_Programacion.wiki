@@ -71,3 +71,27 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
  | __Pantalla de selección inicial__ |
  | -------------------------- |
  | ![](https://i.imgur.com/Ac19Jzl.png) |
+
+ | __Pantalla About__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/Aukx1E6.png) |
+
+ | __Pantalla de ayuda__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/0M82QeB.png) |
+
+ | __Pantalla de selección de niveles__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/pjofTVh.png) |
+
+ | __Nivel 1__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/Mj7bEep.png) |
+
+ | __Nivel 2__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/efCaG2m.png) |
+
+ | __Nivel 3__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/7eh0Kuq.png) |
