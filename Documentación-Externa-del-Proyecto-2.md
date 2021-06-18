@@ -97,12 +97,12 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
  | __Nivel 2__ |
  | -------------------------- |
  | Se muestra la pantalla del nivel 2 en la cual aparece la nave del jugador, 4 asteroides, al igual que los indicadores de información pertinentes. |
- | ![](https://i.imgur.com/efCaG2m.png) |
+ | ![](https://i.imgur.com/p6kUNiE.png) |
 
  | __Nivel 3__ |
  | -------------------------- |
  | Se muestra la pantalla del nivel 3 en la cual aparece la nave del jugador, 5 asteroides, al igual que los indicadores de información pertinentes. |
- | ![](https://i.imgur.com/7eh0Kuq.png) |
+ | ![](https://i.imgur.com/zp0TPQQ.png) |
 
  | __¡Has perdido!__ |
  | -------------------------- |
@@ -112,9 +112,9 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
  | __¡Victoria!__ |
  | -------------------------- |
  | Esta pantalla aparece cuando el jugador supera el nivel. Se ofrece la opción de avanzar al siguiente nivel o devolverse al menú de selección de niveles |
- | ![](https://i.imgur.com/OF3LmHM.png) |
+ | ![](https://i.imgur.com/zZRULqW.png) |
 
  | __¡Victoria final!__ |
  | -------------------------- |
  | Esta pantalla aparece cuando el jugador supera el útimo nivel. Dado a que el jugador ha superado todos los niveles, sólo se ofrece la opción de devolverse al menú de selección de niveles |
- | ![](https://i.imgur.com/7elEDDp.png) |
+ | ![](https://i.imgur.com/hcE1qxP.png) |
