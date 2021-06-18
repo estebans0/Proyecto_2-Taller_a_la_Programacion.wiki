@@ -66,4 +66,4 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
  
  | __Pantalla Inicial__ |
  | -------------------------- |
- | ![](file:///C:/Users/esteb/OneDrive/Documents/ShareX/Screenshots/2021-06/1.%20Pantalla%20inicial.png) |
+ | |
