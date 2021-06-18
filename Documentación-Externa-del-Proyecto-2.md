@@ -74,7 +74,7 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
  | Desde esta pantalla el jugador puede acceder a las opciones de "about" para ver la información del juego, ver puntajes o seleccionar el nivel. |
  | ![](https://i.imgur.com/Ac19Jzl.png) |
 
- | __Pantalla About__ |
+ | __Pantalla about__ |
  | -------------------------- |
  | Desde esta pantalla el jugador puede informarse sobre la información del juego. |
  | ![](https://i.imgur.com/Aukx1E6.png) |
@@ -116,5 +116,5 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
 
  | __¡Victoria final!__ |
  | -------------------------- |
- | Esta pantalla aparece cuando el jugador supera el útimo nivel. Dado que el jugador ha superado todos los niveles sólo se ofrece la opción de devolverse al menú de selección de niveles |
+ | Esta pantalla aparece cuando el jugador supera el útimo nivel. Dado a que el jugador ha superado todos los niveles, sólo se ofrece la opción de devolverse al menú de selección de niveles |
  | ![](https://i.imgur.com/7elEDDp.png) |
