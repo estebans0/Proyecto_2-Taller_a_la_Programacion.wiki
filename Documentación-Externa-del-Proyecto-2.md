@@ -95,3 +95,15 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
  | __Nivel 3__ |
  | -------------------------- |
  | ![](https://i.imgur.com/7eh0Kuq.png) |
+
+ | __Has perdido!__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/EoK9WpG.png) |
+
+ | __Victoria!__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/OF3LmHM.png) |
+
+ | __Victoria final!__ |
+ | -------------------------- |
+ | ![](https://i.imgur.com/7elEDDp.png) |
