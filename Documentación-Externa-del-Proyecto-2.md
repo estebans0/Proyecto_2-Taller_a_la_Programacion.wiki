@@ -96,14 +96,14 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
  | -------------------------- |
  | ![](https://i.imgur.com/7eh0Kuq.png) |
 
- | __Has perdido!__ |
+ | __¡Has perdido!__ |
  | -------------------------- |
  | ![](https://i.imgur.com/EoK9WpG.png) |
 
- | __Victoria!__ |
+ | __¡Victoria!__ |
  | -------------------------- |
  | ![](https://i.imgur.com/OF3LmHM.png) |
 
- | __Victoria final!__ |
+ | __¡Victoria final!__ |
  | -------------------------- |
  | ![](https://i.imgur.com/7elEDDp.png) |
