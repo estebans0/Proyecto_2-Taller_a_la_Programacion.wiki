@@ -66,4 +66,4 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
  
  | __Pantalla Inicial__ |
  | -------------------------- |
- | ![](https://imgur.com/bA0z84R) |
+ | https://estebanjsa.imgur.com/all/?third_party=1 |
