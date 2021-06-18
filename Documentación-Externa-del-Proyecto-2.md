@@ -64,8 +64,9 @@ En esta sección, se explicará el funcionamiento de los métodos fundamentales 
 
  ## Resultados
  
- | __Pantalla inicial__ |
+ | __Nombre de la función__ |
  | -------------------------- |
+ | Esta es la primera pantalla del juego en la cual se puede elegir ya se continuar o salir. |
  | ![](https://i.imgur.com/bA0z84R.png) |
 
  | __Pantalla de selección inicial__ |
